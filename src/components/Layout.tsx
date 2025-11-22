@@ -1,7 +1,7 @@
 import { ReactNode } from "react";
-import { Hotel, Calendar, Users, Bed, Settings, BarChart3 } from "lucide-react";
+import { Calendar, Users, Bed, Settings, BarChart3 } from "lucide-react";
 import { NavLink } from "@/components/NavLink";
-import { cn } from "@/lib/utils";
+import Logo from "@/components/Logo";
 
 interface LayoutProps {
   children: ReactNode;
@@ -22,9 +22,7 @@ const Layout = ({ children }: LayoutProps) => {
       <aside className="w-64 bg-sidebar border-l border-sidebar-border shadow-lg">
         <div className="p-6 border-b border-sidebar-border">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-accent flex items-center justify-center shadow-glow">
-              <Hotel className="w-6 h-6 text-accent-foreground" />
-            </div>
+            <Logo className="w-10 h-10" />
             <div>
               <h1 className="text-xl font-bold text-sidebar-foreground">فندق العقبة</h1>
               <p className="text-xs text-sidebar-foreground/70">نظام الإدارة</p>
