@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    --primary: 215 30% 25%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 210 20% 92%;
+    --secondary-foreground: 215 25% 15%;
+
+    --muted: 210 20% 95%;
+    --muted-foreground: 215 15% 45%;
+
+    --accent: 38 92% 50%;
+    --accent-foreground: 215 30% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 215 15% 88%;
+    --input: 215 15% 88%;
+    --ring: 215 30% 25%;
+
+    --radius: 0.75rem;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 215 30% 15%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(215 30% 25%), hsl(215 35% 35%));
+    --gradient-accent: linear-gradient(135deg, hsl(38 92% 50%), hsl(38 95% 60%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 20% 98%));
+
+    --shadow-sm: 0 2px 8px -2px hsl(215 30% 25% / 0.08);
+    --shadow-md: 0 8px 24px -8px hsl(215 30% 25% / 0.12);
+    --shadow-lg: 0 16px 48px -12px hsl(215 30% 25% / 0.16);
+    --shadow-glow: 0 0 24px hsl(38 92% 50% / 0.25);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 215 30% 25%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 38 92% 50%;
+    --sidebar-primary-foreground: 215 30% 15%;
+    --sidebar-accent: 215 28% 32%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 215 25% 30%;
+    --sidebar-ring: 38 92% 50%;
+  }
+
+  .dark {
+    --background: 215 30% 12%;
+    --foreground: 0 0% 95%;
+
+    --card: 215 28% 16%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 215 28% 16%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 38 92% 50%;
+    --primary-foreground: 215 30% 15%;
+
+    --secondary: 215 25% 20%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 215 25% 18%;
+    --muted-foreground: 215 10% 60%;
+
+    --accent: 38 92% 50%;
+    --accent-foreground: 215 30% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 215 25% 22%;
+    --input: 215 25% 22%;
+    --ring: 38 92% 50%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 215 30% 15%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(215 28% 16%), hsl(215 30% 20%));
+    --gradient-accent: linear-gradient(135deg, hsl(38 92% 50%), hsl(38 95% 60%));
+    --gradient-subtle: linear-gradient(180deg, hsl(215 28% 16%), hsl(215 30% 14%));
+
+    --shadow-sm: 0 2px 8px -2px hsl(0 0% 0% / 0.3);
+    --shadow-md: 0 8px 24px -8px hsl(0 0% 0% / 0.4);
+    --shadow-lg: 0 16px 48px -12px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 24px hsl(38 92% 50% / 0.35);
+
+    --sidebar-background: 215 30% 15%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 38 92% 50%;
+    --sidebar-primary-foreground: 215 30% 15%;
+    --sidebar-accent: 215 28% 20%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 215 25% 18%;
+    --sidebar-ring: 38 92% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
